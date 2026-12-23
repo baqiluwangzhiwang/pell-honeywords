@@ -2,7 +2,11 @@
 
 Research artifacts accompanying *Pell-based honeyword generation with system-issued passwords and probability capping*. The work compares Issued-PTH with Issued-PTH-Cap and representative honeyword generators using RockYou-derived data.
 
-## Repository layout
+## Download research artifacts
+
+[Download the complete reproducibility bundle](https://github.com/baqiluwangzhiwang/pell-honeywords/raw/refs/heads/main/pell-honeywords-reproducibility.zip). Extract it into a local directory and run the commands below from that directory. It contains the source code, results, figures, and corpus preparation instructions. The SHA256SUMS.json file in the archive lists the hashes of its contents.
+
+## Bundle layout
 
 - `python/`: original main experiment, cleaning and plotting scripts.
 - `results/top1000000_v33/`: complete archived main-run aggregate CSVs, paper tables, and timing measurements.
@@ -16,7 +20,7 @@ Research artifacts accompanying *Pell-based honeyword generation with system-iss
 
 Python 3.11 is the recorded main-run version. Install the dependencies with `python -m pip install -r requirements.txt`. For GPU training, use a PyTorch installation appropriate to your CUDA environment. See `results/top1000000_v33/environment_original.txt` for the archived environment report.
 
-Prepare the data as described in [data/README.md](data/README.md). From the repository root, use the archival command (a new run tag avoids overwriting archived CSVs):
+Prepare the data as described in the extracted `data/README.md`. From the repository root, use the archival command (a new run tag avoids overwriting archived CSVs):
 
 ```bash
 python python/pell_honeyword_rockyou_experiment_v4.py --top-n 1000000 --gen-corpus 200000 --deep-corpus 200000 --oracle scheme --res-tag reproduction
