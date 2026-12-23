@@ -1,0 +1,25 @@
+# Sensitive research inputs and generated model state
+/rockyou.txt
+/data/rockyou_clean.csv
+/data/*.pkl
+/data/accounts_meta.json
+/models/
+/results/**/ckpt.pkl*
+**/内部账户缓存/
+**/逐账户/
+*.pkl
+*.pkl.gz
+*.pt
+*.pth
+*.npy
+*.npz
+*.log
+__pycache__/
+*.py[cod]
+.venv/
+.env
+# generated figures
+/figures/generated/
+/pell/figures/experiments/compact_20261107/*.pdf
+/pell/figures/experiments/compact_20261107/*.png
+/pell/figures/experiments/compact_20261107/figure_data_checks.json
